@@ -1,18 +1,11 @@
 import { headers } from "next/headers";
+import { signOut } from "../actions/auth";
 import { auth } from "../lib/auth";
 
 export default async function HomePage() {
     const session = await auth.api.getSession({
         headers: await headers()
     });
-
-    async function signOut() {
-        "use server";
-
-        const data = await auth.api.signOut({
-            headers: await headers()
-        });
-    }
 
     return (
         <div>
