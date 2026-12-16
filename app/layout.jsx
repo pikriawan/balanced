@@ -1,8 +1,14 @@
 import "./globals.css";
+import { Outfit } from "next/font/google";
+
+const outfit = Outfit({
+    subsets: ["latin"],
+    variable: "--font-outfit"
+});
 
 export default function RootLayout({ children }) {
     return (
-        <html lang="id">
+        <html lang="id" className={`${outfit.variable}`}>
             <body>{children}</body>
         </html>
     );
