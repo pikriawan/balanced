@@ -9,7 +9,9 @@ const outfit = Outfit({
 export default function RootLayout({ children }) {
     return (
         <html lang="id" className={`${outfit.variable}`}>
-            <body>{children}</body>
+            <body className="bg-neutral-950 text-neutral-50">
+                {children}
+            </body>
         </html>
     );
 }
